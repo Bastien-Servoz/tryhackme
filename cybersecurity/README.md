@@ -17,3 +17,4 @@ Parcours TryHackMe suivi dans l'ordre. Aucune réponse, aucun flag ni texte de s
 | 26/11/2026 | Database SQL Basics | Bases de données, SQL (SELECT, FROM, WHERE, ORDER BY) | [Journal](journal/2026-11-26.md) |
 | 27/11/2026 | Qu'est-ce que le réseautage ? | Réseaux, Internet, adresses IP et MAC, ping | [Journal](journal/2026-11-27.md) |
 | 28/11/2026 | Intro de LAN | Topologies, switch et routeur, sous-réseaux, ARP, DHCP | [Journal](journal/2026-11-28.md) |
+| 30/11/2026 | Modèle OSI ; Packets & Frames | Couches OSI, paquets et trames, TCP, UDP, ports | [Journal](journal/2026-11-30.md) |
