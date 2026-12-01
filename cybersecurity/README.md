@@ -18,3 +18,4 @@ Parcours TryHackMe suivi dans l'ordre. Aucune réponse, aucun flag ni texte de s
 | 27/11/2026 | Qu'est-ce que le réseautage ? | Réseaux, Internet, adresses IP et MAC, ping | [Journal](journal/2026-11-27.md) |
 | 28/11/2026 | Intro de LAN | Topologies, switch et routeur, sous-réseaux, ARP, DHCP | [Journal](journal/2026-11-28.md) |
 | 30/11/2026 | Modèle OSI ; Packets & Frames | Couches OSI, paquets et trames, TCP, UDP, ports | [Journal](journal/2026-11-30.md) |
+| 01/12/2026 | Étendre votre réseau ; DNS en détail | Redirection de port, pare-feu, VPN, VLAN, DNS | [Journal](journal/2026-12-01.md) |
