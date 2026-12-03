@@ -20,3 +20,4 @@ Parcours TryHackMe suivi dans l'ordre. Aucune réponse, aucun flag ni texte de s
 | 30/11/2026 | Modèle OSI ; Packets & Frames | Couches OSI, paquets et trames, TCP, UDP, ports | [Journal](journal/2026-11-30.md) |
 | 01/12/2026 | Étendre votre réseau ; DNS en détail | Redirection de port, pare-feu, VPN, VLAN, DNS | [Journal](journal/2026-12-01.md) |
 | 02/12/2026 | HTTP en détail | URL, méthodes HTTP, codes d'état, en-têtes, cookies | [Journal](journal/2026-12-02.md) |
+| 03/12/2026 | Comment fonctionnent les sites Web ; Putting it all together | Front end et back end, HTML, JavaScript, failles web, composants et serveurs web | [Journal](journal/2026-12-03.md) |
