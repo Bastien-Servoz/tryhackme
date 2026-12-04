@@ -21,3 +21,4 @@ Parcours TryHackMe suivi dans l'ordre. Aucune réponse, aucun flag ni texte de s
 | 01/12/2026 | Étendre votre réseau ; DNS en détail | Redirection de port, pare-feu, VPN, VLAN, DNS | [Journal](journal/2026-12-01.md) |
 | 02/12/2026 | HTTP en détail | URL, méthodes HTTP, codes d'état, en-têtes, cookies | [Journal](journal/2026-12-02.md) |
 | 03/12/2026 | Comment fonctionnent les sites Web ; Putting it all together | Front end et back end, HTML, JavaScript, failles web, composants et serveurs web | [Journal](journal/2026-12-03.md) |
+| 04/12/2026 | La triade de la CIA ; Concepts de cryptographie | Triade CIA, bases de la cryptographie | [Journal](journal/2026-12-04.md) |
