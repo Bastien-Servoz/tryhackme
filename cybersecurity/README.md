@@ -23,3 +23,4 @@ Parcours TryHackMe suivi dans l'ordre. Aucune réponse, aucun flag ni texte de s
 | 03/12/2026 | Comment fonctionnent les sites Web ; Putting it all together | Front end et back end, HTML, JavaScript, failles web, composants et serveurs web | [Journal](journal/2026-12-03.md) |
 | 04/12/2026 | La triade de la CIA ; Concepts de cryptographie | Triade CIA, bases de la cryptographie | [Journal](journal/2026-12-04.md) |
 | 05/12/2026 | Devenir un hacker | Sécurité offensive, Gobuster, Hydra | [Journal](journal/2026-12-05.md) |
+| 07/12/2026 | Devenez un défenseur | Sécurité défensive, équipe bleue | [Journal](journal/2026-12-07.md) |
