@@ -25,3 +25,4 @@ Parcours TryHackMe suivi dans l'ordre. Aucune réponse, aucun flag ni texte de s
 | 05/12/2026 | Devenir un hacker | Sécurité offensive, Gobuster, Hydra | [Journal](journal/2026-12-05.md) |
 | 07/12/2026 | Devenez un défenseur | Sécurité défensive, équipe bleue | [Journal](journal/2026-12-07.md) |
 | 08/12/2026 | Compétences de recherches ; Principes fondamentaux de Windows 1 | Recherche d'informations en cybersécurité, bases de Windows | [Journal](journal/2026-12-08.md) |
+| 09/12/2026 | Principes fondamentaux de Windows 2 | Outils d'administration Windows | [Journal](journal/2026-12-09.md) |
